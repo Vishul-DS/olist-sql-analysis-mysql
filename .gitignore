@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------
+# .gitignore : a list of files Git must NEVER upload.
+# Each line is a pattern. A line starting with # is a comment.
+# `*` matches any text, `/` marks a folder.
+# ---------------------------------------------------------------
+
+# The raw dataset: large, and it belongs to Olist. Download it from Kaggle (see data/README.md).
+data/*.csv
+data/*.zip
+
+# Your private copy of the load script (it contains your personal folder path).
+sql/*.local.sql
+
+# Your private study notes.
+notes/
+
+# Operating system and editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Secrets: never upload passwords or tokens.
+.env
+*.pem
